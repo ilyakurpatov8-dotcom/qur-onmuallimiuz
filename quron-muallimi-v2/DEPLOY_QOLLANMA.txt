@@ -1,0 +1,22 @@
+NETLIFY GA DEPLOY QILISH (YUKLASH)
+
+Sizda ikkita yo'l bor:
+
+1. GITHUB ORQALI (ENG TO'G'RI YO'L - AI Studio tavsiya qilgan)
+   - Bu papkani GitHub ga yuklang.
+   - Netlify ga kiring va "New site from Git" ni tanlang.
+   - GitHub repozitoriyingizni tanlang.
+   - "Deploy" tugmasini bosing.
+   - Sayt ochilgandan keyin, Netlify sozlamalariga (Site Settings) kiring.
+   - "Environment variables" bo'limiga o'ting.
+   - "Add variable" tugmasini bosing va:
+     Key: GEMINI_API_KEY
+     Value: (Sizning Google Gemini API kalitingiz)
+   - Saqlang va "Deploys" bo'limidan "Trigger deploy" qiling. Shunda sayt qayta yoziladi va ishlaydi.
+
+2. PAPKANI SUDRAB TASHLASH (DRAG & DROP)
+   - Agar buni hohlasangiz, avval kompyuteringizda saytni "qurish" (build) kerak.
+   - Buning uchun API kalitni shu yerda kompyuteringizga kiritishingiz kerak bo'ladi.
+   - Bu usul biroz qiyinroq, chunki API kalit kod ichiga "yopishtirib" yuboriladi.
+
+TAVSIYA: 1-usuldan foydalaning. Bu papka hozir GitHub ga yuklashga tayyor.

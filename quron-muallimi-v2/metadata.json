@@ -1,0 +1,7 @@
+{
+  "name": "Qur'on Muallimi",
+  "description": "Boshlang'ichlar uchun Qur'on o'qishni o'rgatuvchi va xatolarni aniqlab beruvchi zamonaviy platforma.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
